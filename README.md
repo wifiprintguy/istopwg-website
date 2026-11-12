@@ -111,6 +111,18 @@ Bug fixes:
 - The message for an invalid email address (`$EMAIL_REQUIREMENTS`) was never
   defined, so it showed as blank.
 
+Dead links and resources:
+
+- The Privacy Policy links (About menu, page footer, cookie notice) point at
+  `https://isto.org/privacy-policy/`.  The old `ieee-isto.org` domain no longer
+  exists.
+- Pages no longer load Google's retired `jsapi` loader or the old Custom
+  Search stylesheet (which returned 404).  The unused `pwg-search.js`, written
+  for Google's retired AJAX Search API, is removed.
+- The home page links to `/3d/` instead of `/3d`, avoiding a redirect.
+- `wrap.php` recognizes `.jpg` and `.jpeg` files (the pattern was mistyped),
+  and the site no longer sends the obsolete `X-UA-Compatible: IE=9` header.
+
 Configuration:
 
 - `dynamo/config/.htaccess` uses Apache 2.4 syntax (`Require all denied`)
