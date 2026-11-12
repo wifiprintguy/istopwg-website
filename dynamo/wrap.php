@@ -51,7 +51,7 @@ else
     readfile($PATH_TRANSLATED);
     exit(0);
   }
-  else if (preg_match("/\\.(jpg,jpeg)\$/", $PATH_TRANSLATED))
+  else if (preg_match("/\\.(jpg|jpeg)\$/", $PATH_TRANSLATED))
   {
     header("Content-Type: image/jpeg");
     readfile($PATH_TRANSLATED);
