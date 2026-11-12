@@ -26,7 +26,7 @@
 
         'learnMoreLinkEnabled': true,
 
-        'learnMoreLinkHref': 'https://ieee-isto.org/privacy-policy/',
+        'learnMoreLinkHref': 'https://isto.org/privacy-policy/',
 
         'learnMoreLinkText': {
             'en': 'Read Privacy Policy',
