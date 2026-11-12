@@ -62,7 +62,7 @@ if (!$firsttime)
       <div class="panel-heading">3D Printing</div>
       <div class="panel-body">
         <p>The PWG has defined an IPP extension for 3D printing using standard file formats and an associated XML print job ticket format.</p>
-        <p><a class="btn btn-default btn-sm" href="<?= $html_path ?>3d">More Info</a></p>
+        <p><a class="btn btn-default btn-sm" href="<?= $html_path ?>3d/">More Info</a></p>
       </div>
     </div>
   </div>
