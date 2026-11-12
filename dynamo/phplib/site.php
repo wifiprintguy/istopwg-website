@@ -114,8 +114,6 @@ site_header($title = "",		// I - Additional document title
   if ($LOGIN_ID != 0)
     header("Cache-Control: no-cache");
 
-  header("X-UA-Compatible: IE=9");
-
   print("<!DOCTYPE html>\n"
        ."<html lang=\"en\">\n"
        ."<head>\n"
